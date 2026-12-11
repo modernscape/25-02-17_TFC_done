@@ -49,6 +49,9 @@ export default class App {
     this.backItem.isKill = true
     this.loadCount1st = 0
 
+    // App.js の constructor 内
+    new ViewEventHandler()
+
     console.log(eventEmitterUtil_.ee)
 
     eventEmitterUtil_.ee.on("fluid", (e) => {
